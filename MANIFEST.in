@@ -1,0 +1,13 @@
+include README.md
+include LICENSE
+include requirements.txt
+include requirements-dev.txt
+recursive-include django_health *.py
+recursive-include django_health/templates *.html
+recursive-include django_health/static *.css *.js *.png *.jpg *.gif *.ico
+recursive-include django_health/locale *.po *.mo
+global-exclude *.pyc
+global-exclude __pycache__
+global-exclude .git*
+global-exclude .DS_Store
+global-exclude *.egg-info
